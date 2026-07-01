@@ -1,16 +1,79 @@
-## Hi there 👋
+ # Hi 👋, I'm Muskan 
 
-<!--
-**mukn5102005-alt/mukn5102005-alt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💻 Java Developer | B.Tech Graduate | Open to Work
 
-Here are some ideas to get you started:
+I am a passionate Java Developer with a strong interest in software development and problem-solving. I enjoy building web applications and continuously improving my programming skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 About Me
+
+- 🎓 B.Tech Graduate (AKTU)
+- 💻 Interested in Java Development
+- 🌱 Currently learning Advanced Java
+- 🔍 Looking for Software Engineer / Java Developer opportunities
+- 📍 Kanpur, Uttar Pradesh, India
+
+---
+
+ ## 🛠️ Skills
+
+### Programming Languages
+- Java
+- C
+- C#
+- JavaScript
+
+### Backend
+- Core Java
+- JDBC
+- JSP
+- Servlets
+- SQL (MySQL)
+
+### Frontend
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap
+
+### Database
+- MySQL
+
+### AI Tools
+- ChatGPT
+- Claude AI
+
+### Tools & IDEs
+- Git
+- GitHub
+- Visual Studio Code
+- Eclipse IDE
+- NetBeans
+- Visual Studio
+
+### Operating Systems
+- Windows
+
+## 📂 Projects
+
+### 🛒 Shopping Billing System
+A Java-based billing system for managing products and generating bills.
+
+### 🧾 GST Invoice Calculator
+A responsive GST Invoice Calculator built using HTML, CSS, and JavaScript.
+
+### 🌐 Portfolio Website
+A personal portfolio website showcasing my skills, projects, and contact details.
+
+---
+
+## 📫 Connect with Me
+
+- 💼 LinkedIn: https://www.linkedin.com/in/muskan-kasyap-162649370
+- 📧 Email: mukn5102005@gmail.com
+- 🐙 GitHub: https://github.com/mukn5102005-alt
+
+---
+
+⭐ Thank you for visiting my profile!
